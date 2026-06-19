@@ -1,3 +1,4 @@
+# Shared editor defaults for mixed-language repositories.
 root = true
 
 [*]
@@ -8,9 +9,35 @@ trim_trailing_whitespace = true
 indent_style = space
 indent_size = 2
 
-[*.py]
+[*.{py,pyi}]
 indent_size = 4
+max_line_length = 100
 
 [*.go]
 indent_style = tab
 indent_size = 4
+max_line_length = 110
+
+[*.{rs,toml}]
+indent_size = 4
+max_line_length = 100
+
+[*.{ts,tsx,js,jsx,json,yml,yaml}]
+indent_size = 2
+max_line_length = 100
+
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = 100
+
+[Makefile]
+indent_style = tab
+indent_size = 4
+
+[*.{sh,bash}]
+indent_size = 2
+max_line_length = 100
+
+[*.sol]
+indent_size = 4
+max_line_length = 100
